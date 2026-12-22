@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mimpi Kita</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="container header">
+            <a href="index.html" class="logo">Mimpi Kita</a>
+            <nav class="nav">
+                <a href="index.html">Beranda</a>
+                <a href="#daftar">Wishlist</a>
+                <a href="#riwayat">Riwayat</a>
+                <a href="#daftar" class="btn btn-primary">+ Wishlist Baru</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="container hero">
+                <div class="hero-text">
+                    <div class="gold-line"></div>
+                    <p class="eyebrow">Tabungan</p>
+                    <h1>Mimpi kita selangkah demi selangkah, Semoga bisa terwujud</h1>
+                    <p class="lead">Catat setiap rupiah yang kita sisihkan, lihat seberapa dekat tiap wishlist, kita rayakan setiap kemajuannya.</p>
+                    <div class="hero-actions">
+                        <a href="#daftar" class="btn btn-primary">Catat Tabungan</a>
+                        <a href="#daftar" class="btn btn-outline">Lihat Wishlist</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container wishlist" id="bagian-login">
+                <h2>Masuk dulu</h2>
+                <form id="form-login" class="form">
+                    <input id="email" type="email" placeholder="Email" required>
+                    <input id="password" type="password" placeholder="Password" required>
+                    <button type="submit" class="btn btn-primary">Masuk</button>
+                </form>
+            </section>
+            <section class="container wishlist" id="daftar" hidden>
+                <h2>Wishlist kita</h2>
+
+                <form id="form-wishlist" class="form">
+                    <input id="nama" type="text" placeholder="Nama wishlist" required>
+                    <input id="target" type="text" inputmode="numeric" placeholder="Target (Rp)" required>
+                    <button type="submit" class="btn btn-primary">Tambah</button>
+                </form>
+
+                <div class="wishlist-grid" id="grid"></div>
+            </section>
+
+            <section class="container wishlist" id="riwayat" hidden>
+                <h2>Riwayat tabungan</h2>
+                <ul id="daftar-riwayat" class="riwayat"></ul>
+                <button type="button" id="keluar" class="btn btn-primary">Keluar</button>
+            </section>
+        </main>
+
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
