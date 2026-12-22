@@ -1,3 +1,4 @@
+// Ganti KUNCI dengan Publishable key Anda (diawali sb_publishable_)
 const URL_PROYEK = 'https://plfefnihubsbhdqkvxqf.supabase.co';
 const KUNCI = 'sb_publishable_BA2RzVIeUdNUQVMSJLDf3A_JPcFDHI6';
 const db = supabase.createClient(URL_PROYEK, KUNCI);
