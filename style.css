@@ -235,3 +235,26 @@ html {
     padding: 12px 0;
     border-bottom: 1px solid var(--line);
 }
+
+.card.tercapai {
+    border: 2px solid var(--gold);
+}
+
+.card.selamat{
+    color: var(--accent);
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .container{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .nav {
+        gap: 16px;
+    }
+    .form input,
+    .form.btn {
+        flex: 1 1 100%;
+    }
+}

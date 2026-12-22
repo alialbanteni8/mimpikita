@@ -86,6 +86,11 @@ function kartu(item) {
         ' ',
         hapus
     );
+
+    if (persen === 100){
+        el.classList.add('tercapai');
+        el.append(buat('p', 'Selamat, target kalian tercapai!', 'selamat'));
+    }
     return el;
 }
 
