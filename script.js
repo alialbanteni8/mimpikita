@@ -1,4 +1,3 @@
-// Ganti KUNCI dengan Publishable key Anda (diawali sb_publishable_)
 const URL_PROYEK = 'https://plfefnihubsbhdqkvxqf.supabase.co';
 const KUNCI = 'sb_publishable_BA2RzVIeUdNUQVMSJLDf3A_JPcFDHI6';
 const db = supabase.createClient(URL_PROYEK, KUNCI);
@@ -64,14 +63,14 @@ function kartu(item) {
             .update({ terkumpul: item.terkumpul + jumlah })
             .eq('id', item.id);
         if (gagal(ubah.error)) return;
-        const catat = await db.from('riwayat').insert({ nama: item.nama, jumlah: jumlah });
+        const catat = await db.from('riwayat').insert({ wishlist_id: item.id, nama: item.nama, jumlah: jumlah });
         gagal(catat.error);
         muat();
     };
 
-    const hapus = buat('button', 'Hapus');
+   const hapus = buat('button', 'Hapus');
     hapus.onclick = async () => {
-        if (!confirm('Hapus wishlist ini?')) return;
+        if (!confirm('Hapus wishlist ini beserta riwayatnya?')) return;
         const { error } = await db.from('wishlist').delete().eq('id', item.id);
         gagal(error);
         muat();
